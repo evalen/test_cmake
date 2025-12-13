@@ -1,0 +1,22 @@
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure (no MKL)
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -DUSE_MKL=OFF
+      - name: Build
+        run: cmake --build build --config Release
+
+  build-ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure (no MKL)
+        run: cmake -S . -B build -G "Unix Makefiles" -DUSE_MKL=OFF
+      - name: Build
+        run: cmake --build build --config Release

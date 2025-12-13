@@ -1,0 +1,23 @@
+Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/IntelVSImplicitPath'
+
+Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/devenv.com" IntelFortranImplicit.sln /build Debug /project ALL_BUILD
+
+Microsoft Visual Studio 2022 Version 17.14.22 (December 2025).
+Copyright (C) Microsoft Corp. All rights reserved.
+Build started at 2:38 PM...
+1>------ Build started: Project: ZERO_CHECK, Configuration: Debug x64 ------
+1>1>Checking Build System
+2>------ Build started: Project: FortranLib, Configuration: Debug x64 ------
+Generating output.cmake
+Building Custom Rule C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/IntelVSImplicitPath/CMakeLists.txt
+Compiling with Intelr Fortran Compiler 2025.3.1 [Intel(R) 64]...
+hello.f
+Creating library...
+
+Build log written to  "file://C:/dev/test_cmake/build/CMakeFiles/IntelVSImplicitPath/FortranLib.dir/Debug/BuildLog.htm"
+FortranLib - 0 error(s), 0 warning(s)
+3>------ Build started: Project: ALL_BUILD, Configuration: Debug x64 ------
+3>Building Custom Rule C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/IntelVSImplicitPath/CMakeLists.txt
+========== Build: 3 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 2:39 PM and took 10.373 seconds ==========
+

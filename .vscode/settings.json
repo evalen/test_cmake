@@ -1,0 +1,7 @@
+{
+  "cmake.generator": "Ninja",
+  "cmake.toolchain": "cmake/intel-oneapi-toolchain.cmake",
+  "cmake.configureSettings": {
+    "CMAKE_BUILD_TYPE": "Release"
+  }
+}
