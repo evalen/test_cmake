@@ -24,7 +24,7 @@ events:
       The output was:
       0
       MSBuild version 17.14.23+b0019275e for .NET Framework
-      Build started 12/13/2025 8:24:27 PM.
+      Build started 12/13/2025 9:31:28 PM.
       
       Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -53,7 +53,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:03.30
+      Time Elapsed 00:00:03.04
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -79,7 +79,7 @@ events:
       The output was:
       0
       MSBuild version 17.14.23+b0019275e for .NET Framework
-      Build started 12/13/2025 8:24:31 PM.
+      Build started 12/13/2025 9:31:32 PM.
       
       Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\3.31.6-msvc6\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -108,7 +108,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:03.06
+      Time Elapsed 00:00:03.05
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -136,7 +136,7 @@ events:
       
       Microsoft Visual Studio 2022 Version 17.14.22 (December 2025).
       Copyright (C) Microsoft Corp. All rights reserved.
-      Build started at 8:24 PM...
+      Build started at 9:31 PM...
       1>------ Build started: Project: CompilerIdFortran, Configuration: Debug x64 ------
       Compiling with Intelr Fortran Compiler 2025.3.1 [Intel(R) 64]...
       CMakeFortranCompilerId.F
@@ -162,7 +162,7 @@ events:
       Build log written to  "file://C:/dev/test_cmake/build/CMakeFiles/3.31.6-msvc6/CompilerIdFortran/Debug/BuildLog.htm"
       CompilerIdFortran - 0 error(s), 0 warning(s)
       ========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
-      ========== Build completed at 8:24 PM and took 02.910 seconds ==========
+      ========== Build completed at 9:31 PM and took 03.316 seconds ==========
       
       
       Compilation of the Fortran compiler identification source "CMakeFortranCompilerId.F" produced "CompilerIdFortran.exe"
@@ -185,8 +185,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-4x2f0w"
-      binary: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-4x2f0w"
+      source: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-od1d9z"
+      binary: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-od1d9z"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
       CMAKE_C_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
@@ -196,40 +196,40 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-4x2f0w'
+        Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-od1d9z'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_3ddc4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_3b4b7.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.23+b0019275e for .NET Framework
-        Build started 12/13/2025 8:24:56 PM.
+        Build started 12/13/2025 9:31:55 PM.
         
-        Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4x2f0w\\cmTC_3ddc4.vcxproj" on node 1 (default targets).
+        Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-od1d9z\\cmTC_3b4b7.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_3ddc4.dir\\Debug\\".
+          Creating directory "cmTC_3b4b7.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4x2f0w\\Debug\\".
-          Creating directory "cmTC_3ddc4.dir\\Debug\\cmTC_3ddc4.tlog\\".
+          Creating directory "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-od1d9z\\Debug\\".
+          Creating directory "cmTC_3b4b7.dir\\Debug\\cmTC_3b4b7.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_3ddc4.dir\\Debug\\cmTC_3ddc4.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_3ddc4.dir\\Debug\\cmTC_3ddc4.tlog\\unsuccessfulbuild".
+          Creating "cmTC_3b4b7.dir\\Debug\\cmTC_3b4b7.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_3b4b7.dir\\Debug\\cmTC_3b4b7.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3ddc4.dir\\Debug\\\\" /Fd"cmTC_3ddc4.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3b4b7.dir\\Debug\\\\" /Fd"cmTC_3b4b7.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35222 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3ddc4.dir\\Debug\\\\" /Fd"cmTC_3ddc4.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3b4b7.dir\\Debug\\\\" /Fd"cmTC_3b4b7.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4x2f0w\\Debug\\cmTC_3ddc4.exe" /INCREMENTAL /ILK:"cmTC_3ddc4.dir\\Debug\\cmTC_3ddc4.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-4x2f0w/Debug/cmTC_3ddc4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-4x2f0w/Debug/cmTC_3ddc4.lib" /MACHINE:X64  /machine:x64 cmTC_3ddc4.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_3ddc4.vcxproj -> C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4x2f0w\\Debug\\cmTC_3ddc4.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-od1d9z\\Debug\\cmTC_3b4b7.exe" /INCREMENTAL /ILK:"cmTC_3b4b7.dir\\Debug\\cmTC_3b4b7.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-od1d9z/Debug/cmTC_3b4b7.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-od1d9z/Debug/cmTC_3b4b7.lib" /MACHINE:X64  /machine:x64 cmTC_3b4b7.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_3b4b7.vcxproj -> C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-od1d9z\\Debug\\cmTC_3b4b7.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_3ddc4.dir\\Debug\\cmTC_3ddc4.tlog\\unsuccessfulbuild".
-          Touching "cmTC_3ddc4.dir\\Debug\\cmTC_3ddc4.tlog\\cmTC_3ddc4.lastbuildstate".
-        Done Building Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-4x2f0w\\cmTC_3ddc4.vcxproj" (default targets).
+          Deleting file "cmTC_3b4b7.dir\\Debug\\cmTC_3b4b7.tlog\\unsuccessfulbuild".
+          Touching "cmTC_3b4b7.dir\\Debug\\cmTC_3b4b7.tlog\\cmTC_3b4b7.lastbuildstate".
+        Done Building Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-od1d9z\\cmTC_3b4b7.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:02.86
+        Time Elapsed 00:00:02.85
         
       exitCode: 0
   -
@@ -269,8 +269,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-clycp4"
-      binary: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-clycp4"
+      source: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-t0knme"
+      binary: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-t0knme"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
@@ -281,40 +281,40 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-clycp4'
+        Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-t0knme'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c9572.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_68a1c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.23+b0019275e for .NET Framework
-        Build started 12/13/2025 8:25:00 PM.
+        Build started 12/13/2025 9:31:59 PM.
         
-        Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-clycp4\\cmTC_c9572.vcxproj" on node 1 (default targets).
+        Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t0knme\\cmTC_68a1c.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_c9572.dir\\Debug\\".
+          Creating directory "cmTC_68a1c.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-clycp4\\Debug\\".
-          Creating directory "cmTC_c9572.dir\\Debug\\cmTC_c9572.tlog\\".
+          Creating directory "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t0knme\\Debug\\".
+          Creating directory "cmTC_68a1c.dir\\Debug\\cmTC_68a1c.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_c9572.dir\\Debug\\cmTC_c9572.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_c9572.dir\\Debug\\cmTC_c9572.tlog\\unsuccessfulbuild".
+          Creating "cmTC_68a1c.dir\\Debug\\cmTC_68a1c.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_68a1c.dir\\Debug\\cmTC_68a1c.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c9572.dir\\Debug\\\\" /Fd"cmTC_c9572.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_68a1c.dir\\Debug\\\\" /Fd"cmTC_68a1c.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35222 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c9572.dir\\Debug\\\\" /Fd"cmTC_c9572.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_68a1c.dir\\Debug\\\\" /Fd"cmTC_68a1c.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\share\\cmake-3.31\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-clycp4\\Debug\\cmTC_c9572.exe" /INCREMENTAL /ILK:"cmTC_c9572.dir\\Debug\\cmTC_c9572.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-clycp4/Debug/cmTC_c9572.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-clycp4/Debug/cmTC_c9572.lib" /MACHINE:X64  /machine:x64 cmTC_c9572.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_c9572.vcxproj -> C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-clycp4\\Debug\\cmTC_c9572.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t0knme\\Debug\\cmTC_68a1c.exe" /INCREMENTAL /ILK:"cmTC_68a1c.dir\\Debug\\cmTC_68a1c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-t0knme/Debug/cmTC_68a1c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-t0knme/Debug/cmTC_68a1c.lib" /MACHINE:X64  /machine:x64 cmTC_68a1c.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_68a1c.vcxproj -> C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t0knme\\Debug\\cmTC_68a1c.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_c9572.dir\\Debug\\cmTC_c9572.tlog\\unsuccessfulbuild".
-          Touching "cmTC_c9572.dir\\Debug\\cmTC_c9572.tlog\\cmTC_c9572.lastbuildstate".
-        Done Building Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-clycp4\\cmTC_c9572.vcxproj" (default targets).
+          Deleting file "cmTC_68a1c.dir\\Debug\\cmTC_68a1c.tlog\\unsuccessfulbuild".
+          Touching "cmTC_68a1c.dir\\Debug\\cmTC_68a1c.tlog\\cmTC_68a1c.lastbuildstate".
+        Done Building Project "C:\\dev\\test_cmake\\build\\CMakeFiles\\CMakeScratch\\TryCompile-t0knme\\cmTC_68a1c.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:03.17
+        Time Elapsed 00:00:02.86
         
       exitCode: 0
   -
@@ -354,8 +354,8 @@ events:
     checks:
       - "Detecting Fortran compiler ABI info"
     directories:
-      source: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53"
-      binary: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53"
+      source: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp"
+      binary: "C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp"
     cmakeVariables:
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
       CMAKE_Fortran_FLAGS: "/nologo /fpp"
@@ -365,14 +365,14 @@ events:
       variable: "CMAKE_Fortran_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53'
+        Change Dir: 'C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/devenv.com" CMAKE_TRY_COMPILE.sln /build Debug /project cmTC_c48f9
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/devenv.com" CMAKE_TRY_COMPILE.sln /build Debug /project cmTC_c41ba
         
         Microsoft Visual Studio 2022 Version 17.14.22 (December 2025).
         Copyright (C) Microsoft Corp. All rights reserved.
-        Build started at 8:25 PM...
-        1>------ Build started: Project: cmTC_c48f9, Configuration: Debug x64 ------
+        Build started at 9:32 PM...
+        1>------ Build started: Project: cmTC_c41ba, Configuration: Debug x64 ------
         Compiling with Intelr Fortran Compiler 2025.3.1 [Intel(R) 64]...
         CMakeFortranCompilerABI.F90
         Compiling manifest to resources...
@@ -381,29 +381,29 @@ events:
         Linking...
         Microsoft (R) Incremental Linker Version 14.44.35222.0
         Copyright (C) Microsoft Corporation.  All rights reserved.
-        /OUT:C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53/Debug/cmTC_c48f9.exe
+        /OUT:C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp/Debug/cmTC_c41ba.exe
         /VERSION:0.0
         /MANIFEST
-        /MANIFESTFILE:cmTC_c48f9.dir/Debug/cmTC_c48f9.exe.intermediate.manifest
+        /MANIFESTFILE:cmTC_c41ba.dir/Debug/cmTC_c41ba.exe.intermediate.manifest
         "/MANIFESTUAC:level='asInvoker' uiAccess='false'"
         /DEBUG
-        /PDB:C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53/Debug/cmTC_c48f9.pdb
+        /PDB:C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp/Debug/cmTC_c41ba.pdb
         /SUBSYSTEM:CONSOLE
-        /IMPLIB:C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53/Debug/cmTC_c48f9.lib
+        /IMPLIB:C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp/Debug/cmTC_c41ba.lib
         /machine:x64
         /debug
         /INCREMENTAL
-        cmTC_c48f9.dir/Debug/CMakeFortranCompilerABI.obj
-        cmTC_c48f9.dir/Debug/cmTC_c48f9.exe.embed.manifest.res
+        cmTC_c41ba.dir/Debug/CMakeFortranCompilerABI.obj
+        cmTC_c41ba.dir/Debug/cmTC_c41ba.exe.embed.manifest.res
         Embedding manifest...
         Microsoft (R) Manifest Tool
         Copyright (c) Microsoft Corporation.
         All rights reserved.
         
-        Build log written to  "file://C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-bsuy53/cmTC_c48f9.dir/Debug/BuildLog.htm"
-        cmTC_c48f9 - 0 error(s), 0 warning(s)
+        Build log written to  "file://C:/dev/test_cmake/build/CMakeFiles/CMakeScratch/TryCompile-gxxlvp/cmTC_c41ba.dir/Debug/BuildLog.htm"
+        cmTC_c41ba - 0 error(s), 0 warning(s)
         ========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
-        ========== Build completed at 8:25 PM and took 02.549 seconds ==========
+        ========== Build completed at 9:32 PM and took 02.875 seconds ==========
         
       exitCode: 0
   -
@@ -445,7 +445,7 @@ events:
         
         Microsoft Visual Studio 2022 Version 17.14.22 (December 2025).
         Copyright (C) Microsoft Corp. All rights reserved.
-        Build started at 8:25 PM...
+        Build started at 9:32 PM...
         1>------ Build started: Project: ZERO_CHECK, Configuration: Debug x64 ------
         1>1>Checking Build System
         2>------ Build started: Project: FortranLib, Configuration: Debug x64 ------
@@ -460,7 +460,7 @@ events:
         3>------ Build started: Project: ALL_BUILD, Configuration: Debug x64 ------
         3>Building Custom Rule C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/IntelVSImplicitPath/CMakeLists.txt
         ========== Build: 3 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
-        ========== Build completed at 8:25 PM and took 07.501 seconds ==========
+        ========== Build completed at 9:32 PM and took 07.607 seconds ==========
         
       exitCode: 0
 ...
