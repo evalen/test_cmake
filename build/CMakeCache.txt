@@ -213,37 +213,13 @@ CMAKE_STATIC_LINKER_FLAGS_RELEASE:STRING=
 CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=
 
 //No help, variable specified on the command line.
-CMAKE_TOOLCHAIN_FILE:UNINITIALIZED=C:/dev/test_cmake/cmake/intel-oneapi-toolchain.cmake
+CMAKE_TOOLCHAIN_FILE:UNINITIALIZED=C:\dev\test_cmake/cmake/intel-oneapi-toolchain.cmake
 
 //If this value is on, makefiles will be generated without the
 // .SILENT directive, and all commands will be echoed to the console
 // during the make.  This is useful for debugging only. With Visual
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
-
-//Enables cluster BLAS library
-ENABLE_BLACS:BOOL=OFF
-
-//Enables BLAS Fortran95 API
-ENABLE_BLAS95:BOOL=OFF
-
-//Enables cluster DFT library
-ENABLE_CDFT:BOOL=OFF
-
-//Enables LAPACK Fortran95 API
-ENABLE_LAPACK95:BOOL=OFF
-
-//Enables OpenMP Offload functionality
-ENABLE_OMP_OFFLOAD:BOOL=OFF
-
-//Enables cluster LAPACK library
-ENABLE_SCALAPACK:BOOL=OFF
-
-//Enable SYCL compiler support
-ENABLE_SYCL_COMPILER:STRING=AUTO
-
-//Enables compiling a oneMKL SYCL test program
-ENABLE_TRY_SYCL_COMPILE:BOOL=OFF
 
 //Path to a program.
 ICPX_EXECUTABLE:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/compiler/latest/bin/icpx.exe
@@ -254,32 +230,11 @@ ICX_EXECUTABLE:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/compiler/latest/bin/
 //Path to a program.
 IFX_EXECUTABLE:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/compiler/latest/bin/ifx.exe
 
-//The directory containing a CMake configuration file for MKL.
-MKL_DIR:PATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/cmake/mkl
+//MKL interface: intel_ilp64 or intel_lp64
+MKL_INTERFACE:STRING=intel_ilp64
 
-//Path to a file.
-MKL_INCLUDE:PATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/include
-
-//Choose MKL_INTERFACE_FULL options are: intel_ilp64;intel_lp64
-MKL_INTERFACE_FULL:STRING=intel_ilp64
-
-//Choose MKL_LINK options are: static;dynamic;sdl
+//MKL linking mode: dynamic or static
 MKL_LINK:STRING=dynamic
-
-//Choose MKL_MPI options are: intelmpi;mshpc;msmpi
-MKL_MPI:STRING=intelmpi
-
-//Choose MKL_THREADING options are: sequential;intel_thread;tbb_thread
-MKL_THREADING:STRING=intel_thread
-
-//Path to a file.
-MKL_VERSION_H:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/include/mkl_version.h
-
-//Path to a file.
-OMP_DLL_DIR:PATH=C:/Program Files (x86)/Intel/oneAPI/compiler/latest/bin
-
-//Path to a library.
-OMP_LIBRARY:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/compiler/latest/lib/libiomp5md.lib
 
 //Value Computed by CMake
 TestCMake_BINARY_DIR:STATIC=C:/dev/test_cmake/build
@@ -290,23 +245,8 @@ TestCMake_IS_TOP_LEVEL:STATIC=ON
 //Value Computed by CMake
 TestCMake_SOURCE_DIR:STATIC=C:/dev/test_cmake
 
-//Path to a library.
-mkl_blacs_ilp64_file:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/mkl_blacs_ilp64_dll.lib
-
-//Path to a library.
-mkl_cdft_core_file:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/mkl_cdft_core_dll.lib
-
-//Path to a library.
-mkl_core_file:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/mkl_core_dll.lib
-
-//Path to a library.
-mkl_intel_ilp64_file:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/mkl_intel_ilp64_dll.lib
-
-//Path to a library.
-mkl_intel_thread_file:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/mkl_intel_thread_dll.lib
-
-//Path to a library.
-mkl_scalapack_ilp64_file:FILEPATH=C:/Program Files (x86)/Intel/oneAPI/mkl/latest/lib/mkl_scalapack_ilp64_dll.lib
+//Enable linking against Intel MKL
+USE_MKL:BOOL=OFF
 
 
 ########################
@@ -455,8 +395,10 @@ CMAKE_STATIC_LINKER_FLAGS_RELEASE-ADVANCED:INTERNAL=1
 CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_VERBOSE_MAKEFILE
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
-//STRINGS property for variable: ENABLE_SYCL_COMPILER
-ENABLE_SYCL_COMPILER-STRINGS:INTERNAL=AUTO;ON;OFF
 //Result of TRY_COMPILE
 IFORT_LIB_PATH_COMPILED:INTERNAL=TRUE
+//STRINGS property for variable: MKL_INTERFACE
+MKL_INTERFACE-STRINGS:INTERNAL=intel_ilp64;intel_lp64
+//STRINGS property for variable: MKL_LINK
+MKL_LINK-STRINGS:INTERNAL=dynamic;static
 
